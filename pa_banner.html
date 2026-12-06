@@ -18,6 +18,22 @@
   <link href="css/style.css" media="all" rel="stylesheet" type="text/css" />
   <link rel="shortcut icon" href="img/favicon.ico" />
   <link rel=”canonical” href=”http://bloom.yamaguchi-ycde.work/” />
+  <style>
+    .video-banners {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .video-banners video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 600px) {
+      .video-banners { gap: 10px; }
+    }
+  </style>
 </head>
 
 <body>
@@ -58,18 +74,16 @@
               <img src="img/banner_2.jpg" alt="">
             </p>
             <h2>▼動画バナー</h2>
-            <p>
-              <video controls playsinline preload="metadata" style="display: block; width: 100%; max-height: 720px; background: #000;" aria-label="動画バナー TikTok">
+            <div class="video-banners">
+              <video controls playsinline preload="metadata" aria-label="動画バナー TikTok">
                 <source src="videos/TikTok.mp4" type="video/mp4">
                 <a href="videos/TikTok.mp4">動画を開く</a>
               </video>
-            </p>
-            <p>
-              <video controls playsinline preload="metadata" style="display: block; width: 100%; max-height: 720px; background: #000;" aria-label="動画バナー y7_5">
+              <video controls playsinline preload="metadata" aria-label="動画バナー y7_5">
                 <source src="videos/y7_5.mp4" type="video/mp4">
                 <a href="videos/y7_5.mp4">動画を開く</a>
               </video>
-            </p>
+            </div>
             <h2>▼キャンペーンバナー</h2>
             <p>
               <img src="paa/paa_bnr.jpg" alt="">
